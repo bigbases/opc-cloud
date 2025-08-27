@@ -1,0 +1,562 @@
+{
+  "header" : {
+    "site_id" : 1
+  },
+  "FieldDeviceLayer" :
+  [
+    {
+      "name" : "field1",
+      "services" : [
+        {
+          "service_id": 1,
+          "default" : [
+            {"name":"soc", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"soh", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"dc_voltage", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"min_module_temperature", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05}
+          ],
+          "stair" : [
+            {"name":"dc_current", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05,"remainstep":0,"lastval":0,"stepratio": 5,"onstair": 0.2,"maxduration": 120}
+
+          ],
+          "discrete" : [
+            {"name":"max_cell_voltage", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"min_cell_voltage", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05,"values":[3.1,2.5]},
+            {"name":"max_module_temperature", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05}
+          ],
+          "cumulate":[
+          ]
+        },
+        {
+          "service_id": 2,
+          "default" : [
+            {"name":"soc", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"soh", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"dc_voltage", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"dc_current", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"max_cell_voltage", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"min_cell_voltage", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"max_module_temperature", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05}
+          ],
+          "stair" : [
+          ],
+          "discrete" : [
+            {"name":"min_module_temperature", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05,"values":[3.1,2.5]}
+          ],
+          "cumulate":[
+
+          ]
+        },{
+          "service_id": 3,
+          "default" : [
+            {"name":"soc", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"soh", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"dc_voltage", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"dc_current", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"max_cell_voltage", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"min_cell_voltage", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"max_module_temperature", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05}
+          ],
+          "stair" : [
+          ],
+          "discrete" : [
+            {"name":"min_module_temperature", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05,"values":[3.1,2.5]}
+          ],
+          "cumulate":[
+
+          ]
+        }
+      ]
+    },
+    {
+      "name" : "field2",
+      "services" : [
+        {
+          "service_id": 1,
+          "default" : [
+            {"name":"AC_Filter_Temp", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"BATTERY_SIDE_CURRENT", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"BATTERY_SIDE_POWER", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"BATTERY_SIDE_VOLTAGE", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"COMM_FAULT", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"COMM_WARN", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_GRID_CURRENT", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_GRID_POWER", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_GRID_VOLTAGE", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAN_Reference", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT3", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT4", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT5", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT6", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT7", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"HIGH_CUT_SOC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"LOW_CUT_SOC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IGBT_TEMP1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Reference", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"WARN1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"WARN2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05}
+          ],
+          "stair" : [
+
+          ],
+          "discrete":[
+
+          ],
+          "cumulate":[
+
+          ]
+        },
+        {
+          "service_id": 2,
+          "default" : [
+            {"name":"AC_Filter_Temp", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"BATTERY_SIDE_CURRENT", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"BATTERY_SIDE_POWER", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"BATTERY_SIDE_VOLTAGE", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"COMM_FAULT", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"COMM_WARN", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_GRID_CURRENT", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_GRID_POWER", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_GRID_VOLTAGE", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAN_Reference", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT3", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT4", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT5", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT6", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT7", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"HIGH_CUT_SOC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"LOW_CUT_SOC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IGBT_TEMP1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Reference", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"WARN1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"WARN2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05}
+          ],
+          "stair" : [
+
+          ],
+          "discrete":[
+
+          ],
+          "cumulate":[
+
+          ]
+        },
+        {
+          "service_id": 3,
+          "default" : [
+            {"name":"AC_Filter_Temp", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"BATTERY_SIDE_CURRENT", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"BATTERY_SIDE_POWER", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"BATTERY_SIDE_VOLTAGE", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"COMM_FAULT", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"COMM_WARN", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_GRID_CURRENT", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_GRID_POWER", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_GRID_VOLTAGE", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAN_Reference", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT3", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT4", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT5", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT6", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT7", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"HIGH_CUT_SOC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"LOW_CUT_SOC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IGBT_TEMP1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Reference", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"WARN1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"WARN2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05}
+          ],
+          "stair" : [
+
+          ],
+          "discrete":[
+
+          ],
+          "cumulate":[
+
+          ]
+        }
+      ]
+    },
+    {
+      "name" : "field3",
+      "services" : [
+        {
+          "service_id": 1,
+          "default" : [
+            {"name":"AC_ACTIVE", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_REACTIVE", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_FREQ", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_CNT1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_CNT2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_CNT3", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_VOLT1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_VOLT2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_VOLT3", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"COMM_FAULT", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"COMM_WARN", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_CURRENT", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_POWER", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_VOLTAGE", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT3", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT4", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT5", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT6", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT7", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT8", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT9", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IGBT_TEMP1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IGBT_TEMP2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IGBT_TEMP3", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"WARN1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"WARN2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05}
+          ],
+          "stair" : [
+
+          ],
+          "discrete":[
+
+          ],
+          "cumulate":[
+
+          ]
+        },
+        {
+          "service_id": 2,
+          "default" : [
+            {"name":"AC_ACTIVE", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_REACTIVE", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_FREQ", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_CNT1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_CNT2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_CNT3", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_VOLT1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_VOLT2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_VOLT3", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"COMM_FAULT", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"COMM_WARN", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_CURRENT", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_POWER", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_VOLTAGE", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT3", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT4", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT5", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT6", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT7", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT8", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT9", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IGBT_TEMP1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IGBT_TEMP2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IGBT_TEMP3", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"WARN1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"WARN2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05}
+          ],
+          "stair" : [
+
+          ],
+          "discrete":[
+
+          ],
+          "cumulate":[
+
+          ]
+        },
+        {
+          "service_id": 3,
+          "default" : [
+            {"name":"AC_ACTIVE", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_REACTIVE", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_FREQ", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_CNT1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_CNT2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_CNT3", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_VOLT1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_VOLT2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"AC_VOLT3", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"COMM_FAULT", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"COMM_WARN", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_CURRENT", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_POWER", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_VOLTAGE", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT3", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT4", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT5", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT6", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT7", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT8", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FAULT9", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IGBT_TEMP1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IGBT_TEMP2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IGBT_TEMP3", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"WARN1", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"WARN2", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05}
+          ],
+          "stair" : [
+
+          ],
+          "discrete":[
+
+          ],
+          "cumulate":[
+
+          ]
+        }
+      ]
+    },
+    {
+      "name" : "field4",
+      "services" : [
+        {
+          "service_id": 1,
+          "default" : [
+            {"name":"ACTIVEPOWERCONSUMPTION", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"ACTIVEPOWERMAX", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"CTRATIO", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FREQUENCY", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IA", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IB", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IINVERSE", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"INVERSEACTIVEPOWERMAX", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"INVERSEREACTIVEPOWERMAX", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IZERO", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IZEROMAX", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"LOADPERCENT", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"PF", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"PRIMARYNCTRATIO", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"PTRATIO", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"REACTIVEPOWERCONSUMPSION", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VA", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VAB", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VB", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VBC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VCA", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VOB", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TOTALACTIVEPOWER", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TOTALACTIVEPOWERCONSUMPTION", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TOTALAPPARENTPOWER", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TOTALINVERSEACTIVEPOWER", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TOTALINVERSEACTIVEPOWERCONSUMPTION", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TOTALPOWERFACTOR", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TOTALREACTIVEPOWER", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TOTALREACTIVEPOWERCONSUMPTION", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05}
+          ],
+          "stair" : [
+
+          ],
+          "discrete":[
+
+          ],
+          "cumulate":[
+
+          ]
+        },
+        {
+          "service_id": 2,
+          "default" : [
+            {"name":"ACTIVEPOWERCONSUMPTION", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"ACTIVEPOWERMAX", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"CTRATIO", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"FREQUENCY", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IA", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IB", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IINVERSE", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"INVERSEACTIVEPOWERMAX", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"INVERSEREACTIVEPOWERMAX", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IZERO", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IZEROMAX", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"LOADPERCENT", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"PF", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"PRIMARYNCTRATIO", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"PTRATIO", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"REACTIVEPOWERCONSUMPSION", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VA", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VAB", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VB", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VBC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VCA", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VOB", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TOTALACTIVEPOWER", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TOTALACTIVEPOWERCONSUMPTION", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TOTALAPPARENTPOWER", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TOTALINVERSEACTIVEPOWER", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TOTALINVERSEACTIVEPOWERCONSUMPTION", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TOTALPOWERFACTOR", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TOTALREACTIVEPOWER", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TOTALREACTIVEPOWERCONSUMPTION", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05}
+          ],
+          "stair" : [
+
+          ],
+          "discrete":[
+
+          ],
+          "cumulate":[
+
+          ]
+        }
+      ]
+    },
+    {
+      "name" : "field5",
+      "services" : [
+        {
+          "service_id": 1,
+          "default" : [
+            {"name":"AC_Power", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DC_Power", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"PowerGenerationEfficiency", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05}
+          ],
+          "stair" : [
+
+          ],
+          "discrete":[
+
+          ],
+          "cumulate":[
+
+          ]
+        }
+      ]
+    },
+    {
+      "name" : "field6",
+      "services" : [
+        {
+          "service_id": 1,
+          "default" : [
+            {"name":"ActivePowerConsumption", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"ApparantPowerConsumption", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"CT_Ratio", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DI1_Counter", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DI2_Counter", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DI_DebounceTime", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DemandTime", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Frequency", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IA", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IAVG", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IB", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Load_Factor_of_Phase_A", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Load_Factor_of_Phase_B", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Load_Factor_of_Phase_C", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"PT_Ratio", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Pf", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"ReactivePowerCounsumption", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VA", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VAB", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VAVG", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VB", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TotalApparentPower", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VCA", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05}
+          ],
+          "stair" : [
+
+          ],
+          "discrete":[
+
+          ],
+          "cumulate":[
+
+          ]
+        },
+        {
+          "service_id": 2,
+          "default" : [
+            {"name":"ActivePowerConsumption", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"ApparantPowerConsumption", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"CT_Ratio", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DI1_Counter", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DI2_Counter", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DI_DebounceTime", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DemandTime", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Frequency", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IA", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IAVG", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IB", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Load_Factor_of_Phase_A", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Load_Factor_of_Phase_B", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Load_Factor_of_Phase_C", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"PT_Ratio", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Pf", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"ReactivePowerCounsumption", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VA", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VAB", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VAVG", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VB", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TotalApparentPower", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VCA", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05}
+          ],
+          "stair" : [
+
+          ],
+          "discrete":[
+
+          ],
+          "cumulate":[
+
+          ]
+        },
+        {
+          "service_id": 3,
+          "default" : [
+            {"name":"ActivePowerConsumption", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"ApparantPowerConsumption", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"CT_Ratio", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DI1_Counter", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DI2_Counter", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DI_DebounceTime", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"DemandTime", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Frequency", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IA", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IAVG", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IB", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"IC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Load_Factor_of_Phase_A", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Load_Factor_of_Phase_B", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Load_Factor_of_Phase_C", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"PT_Ratio", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"Pf", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"ReactivePowerCounsumption", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VA", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VAB", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VAVG", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VB", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"TotalApparentPower", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VC", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05},
+            {"name":"VCA", "group":1,"leader":true,"trend":0,"mean":0,"std":1,"anomaly":0.05}
+          ],
+          "stair" : [
+
+          ],
+          "discrete":[
+
+          ],
+          "cumulate":[
+
+          ]
+        }
+      ]
+    }
+
+  ]
+
+}

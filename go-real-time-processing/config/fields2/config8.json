@@ -1,0 +1,278 @@
+{
+  "header": {
+    "site_id": 8
+  },
+  "fielddevicelayer": [
+    {
+      "name": "field1",
+      "field": [
+        {
+          "service_id": 1,
+          "service": [
+            {"name": "min_module_temperature","interval":0.1,"threshold":0.735,"timestep":30},
+            {"name": "max_module_temperature","interval":0.1,"threshold":1.21,"timestep":30},
+            {"name": "soc","interval":0.1,"threshold":14.4,"timestep":10},
+            {"name": "dc_voltage","interval":0.1,"threshold":18.4,"timestep":30},
+            {"name": "dc_current","interval":0.1,"threshold":13.9,"timestep":10},
+            {"name": "max_cell_voltage","interval":0.1,"threshold":0.4,"timestep":30},
+            {"name": "min_cell_voltage","interval":0.1,"threshold":0.4,"timestep":30}
+          ]
+        },
+        {
+          "service_id": 2,
+          "service": [
+            {"name": "min_module_temperature","interval":0.1,"threshold":0.755,"timestep":30},
+            {"name": "soc","interval":0.1,"threshold":14.5,"timestep":10},
+            {"name": "dc_voltage","interval":0.1,"threshold":19.0,"timestep":30},
+            {"name": "dc_current","interval":0.1,"threshold":14.5,"timestep":10},
+            {"name": "max_cell_voltage","interval":0.1,"threshold":0.4,"timestep":30},
+            {"name": "min_cell_voltage","interval":0.1,"threshold":0.4,"timestep":30},
+            {"name": "max_module_temperature","interval":0.1,"threshold":1.09,"timestep":30}
+          ]
+        },
+        {
+          "service_id": 3,
+          "service": [
+            {"name": "min_module_temperature","interval":0.1,"threshold":1.84,"timestep":30},
+            {"name": "soc","interval":0.1,"threshold":14.5,"timestep":10},
+            {"name": "dc_voltage","interval":0.1,"threshold":18.7,"timestep":30},
+            {"name": "dc_current","interval":0.1,"threshold":14.2,"timestep":10},
+            {"name": "max_cell_voltage","interval":0.1,"threshold":0.4,"timestep":30},
+            {"name": "min_cell_voltage","interval":0.1,"threshold":0.4,"timestep":30},
+            {"name": "max_module_temperature","interval":0.1,"threshold":1.44,"timestep":30}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "field2",
+      "field": [
+        {
+          "service_id": 1,
+          "service": [
+            {"name": "ac_filter_temp","interval":0.1,"threshold":5,"timestep":30},
+            {"name": "battery_side_current","interval":0.1,"threshold":9.09,"timestep":10},
+            {"name": "battery_side_power","interval":0.1,"threshold":6.80,"timestep":10},
+            {"name": "battery_side_voltage","interval":0.1,"threshold":7.75,"timestep":10},
+            {"name": "dc_grid_current","interval":0.1,"threshold":9.01,"timestep":10},
+            {"name": "dc_grid_power","interval":0.1,"threshold":6.84,"timestep":10},
+            {"name": "dc_grid_voltage","interval":0.1,"threshold":4,"timestep":30},
+            {"name": "fan_reference","interval":0.1,"threshold":177,"timestep":30},
+            {"name": "igbt_temp1","interval":0.1,"threshold":11,"timestep":30},
+            {"name": "reference","interval":0.1,"threshold":6.86,"timestep":10}
+          ]
+        },
+        {
+          "service_id": 2,
+          "service": [
+            {"name": "ac_filter_temp","interval":0.1,"threshold":4,"timestep":30},
+            {"name": "battery_side_current","interval":0.1,"threshold":9.12,"timestep":10},
+            {"name": "battery_side_power","interval":0.1,"threshold":6.86,"timestep":10},
+            {"name": "battery_side_voltage","interval":0.1,"threshold":7.99,"timestep":30},
+            {"name": "dc_grid_current","interval":0.1,"threshold":9.28,"timestep":10},
+            {"name": "dc_grid_power","interval":0.1,"threshold":7.07,"timestep":10},
+            {"name": "dc_grid_voltage","interval":0.1,"threshold":7,"timestep":30},
+            {"name": "fan_reference","interval":0.1,"threshold":160,"timestep":30},
+            {"name": "igbt_temp1","interval":0.1,"threshold":11,"timestep":30},
+            {"name": "reference","interval":0.1,"threshold":6.86,"timestep":10}
+          ]
+        },
+        {
+          "service_id": 3,
+          "service": [
+            {"name": "ac_filter_temp","interval":0.1,"threshold":5,"timestep":30},
+            {"name": "battery_side_current","interval":0.1,"threshold":9.26,"timestep":10},
+            {"name": "battery_side_power","interval":0.1,"threshold":6.58,"timestep":10},
+            {"name": "battery_side_voltage","interval":0.1,"threshold":7.88,"timestep":30},
+            {"name": "dc_grid_current","interval":0.1,"threshold":9.24,"timestep":10},
+            {"name": "dc_grid_power","interval":0.1,"threshold":7.00,"timestep":10},
+            {"name": "dc_grid_voltage","interval":0.1,"threshold":6,"timestep":30},
+            {"name": "fan_reference","interval":0.1,"threshold":190,"timestep":30},
+            {"name": "igbt_temp1","interval":0.1,"threshold":10,"timestep":30},
+            {"name": "reference","interval":0.1,"threshold":6.93,"timestep":10}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "field3",
+      "field": [
+        {
+          "service_id": 1,
+          "service": [
+            {"name": "ac_active","interval":0.1,"threshold":4.53,"timestep":10},
+            {"name": "ac_reactive","interval":0.1,"threshold":1.6,"timestep":30},
+            {"name": "ac_freq","interval":0.1,"threshold":0.1,"timestep":30},
+            {"name": "ac_cnt1","interval":0.1,"threshold":5.22,"timestep":1},
+            {"name": "ac_cnt2","interval":0.1,"threshold":5.37,"timestep":1},
+            {"name": "ac_cnt3","interval":0.1,"threshold":5.39,"timestep":1},
+            {"name": "ac_volt1","interval":0.1,"threshold":12,"timestep":30},
+            {"name": "ac_volt2","interval":0.1,"threshold":10,"timestep":30},
+            {"name": "ac_volt3","interval":0.1,"threshold":10,"timestep":30},
+            {"name": "dc_current","interval":0.1,"threshold":6.31,"timestep":1},
+            {"name": "dc_power","interval":0.1,"threshold":4.65,"timestep":1},
+            {"name": "dc_voltage","interval":0.1,"threshold":2,"timestep":30},
+            {"name": "igbt_temp1","interval":0.1,"threshold":9,"timestep":30},
+            {"name": "igbt_temp2","interval":0.1,"threshold":9,"timestep":30},
+            {"name": "igbt_temp3","interval":0.1,"threshold":7,"timestep":30}
+          ]
+        },
+        {
+          "service_id": 2,
+          "service": [
+            {"name": "ac_active","interval":0.1,"threshold":9.46,"timestep":1},
+            {"name": "ac_reactive","interval":0.1,"threshold":0.8,"timestep":30},
+            {"name": "ac_freq","interval":0.1,"threshold":0.1,"timestep":30},
+            {"name": "ac_cnt1","interval":0.1,"threshold":11.7,"timestep":1},
+            {"name": "ac_cnt2","interval":0.1,"threshold":11.9,"timestep":1},
+            {"name": "ac_cnt3","interval":0.1,"threshold":11.8,"timestep":1},
+            {"name": "ac_volt1","interval":0.1,"threshold":10,"timestep":30},
+            {"name": "ac_volt2","interval":0.1,"threshold":9,"timestep":30},
+            {"name": "ac_volt3","interval":0.1,"threshold":9,"timestep":30},
+            {"name": "dc_current","interval":0.1,"threshold":12.9,"timestep":1},
+            {"name": "dc_power","interval":0.1,"threshold":9.59,"timestep":1},
+            {"name": "dc_voltage","interval":0.1,"threshold":2,"timestep":30},
+            {"name": "igbt_temp1","interval":0.1,"threshold":6,"timestep":30},
+            {"name": "igbt_temp2","interval":0.1,"threshold":5,"timestep":30},
+            {"name": "igbt_temp3","interval":0.1,"threshold":5,"timestep":30}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "field4",
+      "field": [
+        {
+          "service_id": 1,
+          "service": [
+            {"name": "active_power_consumption","interval":0.1,"threshold":1346731,"timestep":10},
+            {"name": "frequency","interval":0.1,"threshold":0.11,"timestep":30},
+            {"name": "ia","interval":0.1,"threshold":78.4,"timestep":1},
+            {"name": "ib","interval":0.1,"threshold":78.1,"timestep":1},
+            {"name": "ic","interval":0.1,"threshold":91.3,"timestep":1},
+            {"name": "pf","interval":0.1,"threshold":0.0717,"timestep":30},
+            {"name": "va","interval":0.1,"threshold":1.39,"timestep":30},
+            {"name": "vab","interval":0.1,"threshold":1.45,"timestep":30},
+            {"name": "vb","interval":0.1,"threshold":2.44,"timestep":30},
+            {"name": "vbc","interval":0.1,"threshold":2.53,"timestep":30},
+            {"name": "vc","interval":0.1,"threshold":1.31,"timestep":30},
+            {"name": "vca","interval":0.1,"threshold":2.24,"timestep":30},
+            {"name": "total_apparent_power","interval":0.1,"threshold":51535,"timestep":1},
+            {"name": "total_reactive_power","interval":0.1,"threshold":3990,"timestep":10}
+          ]
+        },
+        {
+          "service_id": 2,
+          "service": [
+            {"name": "frequency","interval":0.1,"threshold":0.1,"timestep":30},
+            {"name": "ia","interval":0.1,"threshold":2.54,"timestep":10},
+            {"name": "ib","interval":0.1,"threshold":3.39,"timestep":10},
+            {"name": "ic","interval":0.1,"threshold":2.36,"timestep":10},
+            {"name": "izero","interval":0.1,"threshold":0.0815,"timestep":10},
+            {"name": "va","interval":0.1,"threshold":1.39,"timestep":30},
+            {"name": "vab","interval":0.1,"threshold":2.45,"timestep":30},
+            {"name": "vb","interval":0.1,"threshold":1.45,"timestep":30},
+            {"name": "vbc","interval":0.1,"threshold":2.57,"timestep":30},
+            {"name": "vc","interval":0.1,"threshold":1.33,"timestep":30},
+            {"name": "vca","interval":0.1,"threshold":2.26,"timestep":30},
+            {"name": "total_active_power","interval":0.1,"threshold":277,"timestep":30},
+            {"name": "total_active_power_consumption","interval":0.1,"threshold":1,"timestep":1},
+            {"name": "total_inverse_active_power","interval":0.1,"threshold":292,"timestep":10},
+            {"name": "total_inverse_active_power_consumption","interval":0.1,"threshold":1,"timestep":1},
+            {"name": "total_reactive_power","interval":0.1,"threshold":256,"timestep":30}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "field5",
+      "field": [
+        {
+          "service_id": 1,
+          "service": [
+            {"name": "ac_power","interval":0.1,"threshold":17.9,"timestep":1},
+            {"name": "dc_power","interval":0.1,"threshold":18.4,"timestep":1},
+            {"name": "power_generation_efficiency","interval":0.1,"threshold":25.2,"timestep":1}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "field6",
+      "field": [
+        {
+          "service_id": 1,
+          "service": [
+            {"name": "active_power_consumption","interval":0.1,"threshold":14667,"timestep":10},
+            {"name": "apparant_power_consumption","interval":0.1,"threshold":13372,"timestep":30},
+            {"name": "ct_ratio","interval":0.1,"threshold":246,"timestep":30},
+            {"name": "frequency","interval":0.1,"threshold":0.213,"timestep":10},
+            {"name": "ia","interval":0.1,"threshold":4.02,"timestep":30},
+            {"name": "iavg","interval":0.1,"threshold":1.34,"timestep":30},
+            {"name": "ic","interval":0.1,"threshold":0.360,"timestep":30},
+            {"name": "load_factor_of_phase_a","interval":0.1,"threshold":2.68,"timestep":30},
+            {"name": "pf","interval":0.1,"threshold":0.312,"timestep":30},
+            {"name": "reactive_power_counsumption","interval":0.1,"threshold":1.21,"timestep":30},
+            {"name": "va","interval":0.1,"threshold":1.66,"timestep":30},
+            {"name": "vab","interval":0.1,"threshold":2.74,"timestep":30},
+            {"name": "vavg","interval":0.1,"threshold":1.47,"timestep":30},
+            {"name": "vb","interval":0.1,"threshold":1.43,"timestep":30},
+            {"name": "total_active_power","interval":0.1,"threshold":854,"timestep":10},
+            {"name": "total_apparent_power","interval":0.1,"threshold":854,"timestep":10},
+            {"name": "total_reactive_power","interval":0.1,"threshold":854,"timestep":10},
+            {"name": "vc","interval":0.1,"threshold":1.43,"timestep":30},
+            {"name": "vca","interval":0.1,"threshold":1.43,"timestep":30}
+          ]
+        },
+        {
+          "service_id": 2,
+          "service": [
+            {"name": "active_power_consumption","interval":0.1,"threshold":58691,"timestep":10},
+            {"name": "apparant_power_consumption","interval":0.1,"threshold":11627,"timestep":30},
+            {"name": "frequency","interval":0.1,"threshold":0.221,"timestep":30},
+            {"name": "ia","interval":0.1,"threshold":11.2,"timestep":1},
+            {"name": "iavg","interval":0.1,"threshold":23.13,"timestep":1},
+            {"name": "ib","interval":0.1,"threshold":19.81,"timestep":1},
+            {"name": "ic","interval":0.1,"threshold":17.12,"timestep":1},
+            {"name": "load_factor_of_phase_a","interval":0.1,"threshold":5.61,"timestep":1},
+            {"name": "load_factor_of_phase_b","interval":0.1,"threshold":2.74,"timestep":1},
+            {"name": "pf","interval":0.1,"threshold":0.297,"timestep":10},
+            {"name": "reactive_power_counsumption","interval":0.1,"threshold":4.85,"timestep":30},
+            {"name": "va","interval":0.1,"threshold":1.34,"timestep":30},
+            {"name": "vab","interval":0.1,"threshold":2.47,"timestep":30},
+            {"name": "vavg","interval":0.1,"threshold":1.36,"timestep":30},
+            {"name": "vb","interval":0.1,"threshold":1.38,"timestep":30},
+            {"name": "total_active_power","interval":0.1,"threshold":4269,"timestep":1},
+            {"name": "total_apparent_power","interval":0.1,"threshold":4024,"timestep":1},
+            {"name": "total_reactive_power","interval":0.1,"threshold":560,"timestep":10},
+            {"name": "vc","interval":0.1,"threshold":1.38,"timestep":30},
+            {"name": "vca","interval":0.1,"threshold":1.38,"timestep":30}
+          ]
+        },
+        {
+          "service_id": 3,
+          "service": [
+            {"name": "active_power_consumption","interval":0.1,"threshold":78.1,"timestep":30},
+            {"name": "apparant_power_consumption","interval":0.1,"threshold":33214,"timestep":10},
+            {"name": "frequency","interval":0.1,"threshold":0.119,"timestep":30},
+            {"name": "iavg","interval":0.1,"threshold":3.22,"timestep":10},
+            {"name": "ib","interval":0.1,"threshold":9.21,"timestep":10},
+            {"name": "ic","interval":0.1,"threshold":3.27,"timestep":10},
+            {"name": "load_factor_of_phase_b","interval":0.1,"threshold":6.14,"timestep":10},
+            {"name": "pf","interval":0.1,"threshold":0.161,"timestep":30},
+            {"name": "reactive_power_counsumption","interval":0.1,"threshold":33856,"timestep":10},
+            {"name": "va","interval":0.1,"threshold":1.37,"timestep":1},
+            {"name": "vab","interval":0.1,"threshold":2.47,"timestep":1},
+            {"name": "vavg","interval":0.1,"threshold":1.33,"timestep":1},
+            {"name": "vb","interval":0.1,"threshold":1.39,"timestep":1},
+            {"name": "total_active_power","interval":0.1,"threshold":1119,"timestep":10},
+            {"name": "total_apparent_power","interval":0.1,"threshold":2093,"timestep":10},
+            {"name": "total_reactive_power","interval":0.1,"threshold":1770,"timestep":10},
+            {"name": "vc","interval":0.1,"threshold":1.39,"timestep":1},
+            {"name": "vca","interval":0.1,"threshold":1.39,"timestep":1}
+          ]
+        }
+      ]
+    }
+  ]
+}

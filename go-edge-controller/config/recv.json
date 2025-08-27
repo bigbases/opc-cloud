@@ -1,0 +1,432 @@
+{
+  "header": {
+    "site_id": 1,
+    "timestamp": 1691165365
+  },
+  "FieldDeviceLayer": [
+    {
+      "name": "field1",
+      "field": [
+        {
+          "service_id": 1,
+          "service": [
+            {"name": "min_module_temperature", "value": 3.1},
+            {"name": "max_module_temperature", "value": 8.17},
+            {"name": "soc", "value": -0.74},
+            {"name": "soh", "value": -0.19},
+            {"name": "dc_voltage", "value": -0.45},
+            {"name": "dc_current", "value": -0.27},
+            {"name": "max_cell_voltage", "value": 1.56},
+            {"name": "min_cell_voltage", "value": -0.48}
+          ]
+        },
+        {
+          "service_id": 2,
+          "service": [
+            {"name": "min_module_temperature", "value": 2.5},
+            {"name": "soc", "value": 0.31},
+            {"name": "soh", "value": 0.31},
+            {"name": "dc_voltage", "value": 0.08},
+            {"name": "dc_current", "value": 1.01},
+            {"name": "max_cell_voltage", "value": -0.09},
+            {"name": "min_cell_voltage", "value": 1.04},
+            {"name": "max_module_temperature", "value": 0.31}
+          ]
+        },
+        {
+          "service_id": 3,
+          "service": [
+            {"name": "min_module_temperature", "value": 3.1},
+            {"name": "soc", "value": -1.34},
+            {"name": "soh", "value": 1.67},
+            {"name": "dc_voltage", "value": -2.41},
+            {"name": "dc_current", "value": 1.04},
+            {"name": "max_cell_voltage", "value": -0.64},
+            {"name": "min_cell_voltage", "value": -0.11},
+            {"name": "max_module_temperature", "value": -0.74}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "field2",
+      "field": [
+        {
+          "service_id": 1,
+          "service": [
+            {"name": "AC_Filter_Temp", "value": 0.49},
+            {"name": "BATTERY_SIDE_CURRENT", "value": -0.28},
+            {"name": "BATTERY_SIDE_POWER", "value": -0.19},
+            {"name": "BATTERY_SIDE_VOLTAGE", "value": -0.5},
+            {"name": "COMM_FAULT", "value": -0.29},
+            {"name": "COMM_WARN", "value": -0.54},
+            {"name": "DC_GRID_CURRENT", "value": 0.35000000000000003},
+            {"name": "DC_GRID_POWER", "value": -1.43},
+            {"name": "DC_GRID_VOLTAGE", "value": 0.16},
+            {"name": "FAN_Reference", "value": 1.02},
+            {"name": "FAULT1", "value": -0.86},
+            {"name": "FAULT2", "value": -1.59},
+            {"name": "FAULT3", "value": -0.39},
+            {"name": "FAULT4", "value": -0.24},
+            {"name": "FAULT5", "value": -0.75},
+            {"name": "FAULT6", "value": 0.63},
+            {"name": "FAULT7", "value": -0.64},
+            {"name": "HIGH_CUT_SOC", "value": -1.11},
+            {"name": "LOW_CUT_SOC", "value": -0.47000000000000003},
+            {"name": "IGBT_TEMP1", "value": 0.48},
+            {"name": "Reference", "value": -0.8},
+            {"name": "WARN1", "value": 0.24},
+            {"name": "WARN2", "value": -1.42}
+          ]
+        },
+        {
+          "service_id": 2,
+          "service": [
+            {"name": "AC_Filter_Temp", "value": 1},
+            {"name": "BATTERY_SIDE_CURRENT", "value": 1.55},
+            {"name": "BATTERY_SIDE_POWER", "value": 1.43},
+            {"name": "BATTERY_SIDE_VOLTAGE", "value": -1.67},
+            {"name": "COMM_FAULT", "value": 0.33},
+            {"name": "COMM_WARN", "value": -0.48},
+            {"name": "DC_GRID_CURRENT", "value": -0.41000000000000003},
+            {"name": "DC_GRID_POWER", "value": -1.08},
+            {"name": "DC_GRID_VOLTAGE", "value": 0.46},
+            {"name": "FAN_Reference", "value": -0.51},
+            {"name": "FAULT1", "value": 0.09},
+            {"name": "FAULT2", "value": 0.5},
+            {"name": "FAULT3", "value": 0},
+            {"name": "FAULT4", "value": 0.12},
+            {"name": "FAULT5", "value": -1.9100000000000001},
+            {"name": "FAULT6", "value": 0.63},
+            {"name": "FAULT7", "value": -0.23},
+            {"name": "HIGH_CUT_SOC", "value": 0.91},
+            {"name": "LOW_CUT_SOC", "value": -0.55},
+            {"name": "IGBT_TEMP1", "value": 0.18},
+            {"name": "Reference", "value": -1.51},
+            {"name": "WARN1", "value": 0.06},
+            {"name": "WARN2", "value": 0.49}
+          ]
+        },
+        {
+          "service_id": 3,
+          "service": [
+            {"name": "AC_Filter_Temp", "value": 0.63},
+            {"name": "BATTERY_SIDE_CURRENT", "value": 0.44},
+            {"name": "BATTERY_SIDE_POWER", "value": 0.66},
+            {"name": "BATTERY_SIDE_VOLTAGE", "value": 1.45},
+            {"name": "COMM_FAULT", "value": -1.6500000000000001},
+            {"name": "COMM_WARN", "value": 0.85},
+            {"name": "DC_GRID_CURRENT", "value": -1.24},
+            {"name": "DC_GRID_POWER", "value": 1.8},
+            {"name": "DC_GRID_VOLTAGE", "value": -0.78},
+            {"name": "FAN_Reference", "value": 0.38},
+            {"name": "FAULT1", "value": -1.35},
+            {"name": "FAULT2", "value": 0.14},
+            {"name": "FAULT3", "value": 0.09},
+            {"name": "FAULT4", "value": 0.35000000000000003},
+            {"name": "FAULT5", "value": 1.33},
+            {"name": "FAULT6", "value": 1.49},
+            {"name": "FAULT7", "value": -2.0100000000000002},
+            {"name": "HIGH_CUT_SOC", "value": 0.5},
+            {"name": "LOW_CUT_SOC", "value": -0.79},
+            {"name": "IGBT_TEMP1", "value": -0.71},
+            {"name": "Reference", "value": -0.15},
+            {"name": "WARN1", "value": -1.95},
+            {"name": "WARN2", "value": 0.16}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "field3",
+      "field": [
+        {
+          "service_id": 1,
+          "service": [
+            {"name": "AC_ACTIVE", "value": -0.25},
+            {"name": "AC_REACTIVE", "value": -1.04},
+            {"name": "AC_FREQ", "value": -0.61},
+            {"name": "AC_CNT1", "value": 0.22},
+            {"name": "AC_CNT2", "value": -0.04},
+            {"name": "AC_CNT3", "value": 0.59},
+            {"name": "AC_VOLT1", "value": -0.46},
+            {"name": "AC_VOLT2", "value": 0.64},
+            {"name": "AC_VOLT3", "value": -0.89},
+            {"name": "COMM_FAULT", "value": 0.71},
+            {"name": "COMM_WARN", "value": -1.5},
+            {"name": "DC_CURRENT", "value": -0.8},
+            {"name": "DC_POWER", "value": -0.9},
+            {"name": "DC_VOLTAGE", "value": 0.08},
+            {"name": "FAULT1", "value": 1.04},
+            {"name": "FAULT2", "value": -0.09},
+            {"name": "FAULT3", "value": 0.56},
+            {"name": "FAULT4", "value": -0.11},
+            {"name": "FAULT5", "value": 0.31},
+            {"name": "FAULT6", "value": -0.36},
+            {"name": "FAULT7", "value": 1.71},
+            {"name": "FAULT8", "value": -0.72},
+            {"name": "FAULT9", "value": 1.95},
+            {"name": "IGBT_TEMP1", "value": -1.07},
+            {"name": "IGBT_TEMP2", "value": 0.17},
+            {"name": "IGBT_TEMP3", "value": -0.44},
+            {"name": "WARN1", "value": 0.03},
+            {"name": "WARN2", "value": -0.08}
+          ]
+        },
+        {
+          "service_id": 2,
+          "service": [
+            {"name": "AC_ACTIVE", "value": -0.68},
+            {"name": "AC_REACTIVE", "value": -1.06},
+            {"name": "AC_FREQ", "value": 1.37},
+            {"name": "AC_CNT1", "value": -0.05},
+            {"name": "AC_CNT2", "value": 0.63},
+            {"name": "AC_CNT3", "value": 0.43},
+            {"name": "AC_VOLT1", "value": -0.38},
+            {"name": "AC_VOLT2", "value": -1},
+            {"name": "AC_VOLT3", "value": -0.96},
+            {"name": "COMM_FAULT", "value": 1.22},
+            {"name": "COMM_WARN", "value": 0.45},
+            {"name": "DC_CURRENT", "value": -0.26},
+            {"name": "DC_POWER", "value": -1.92},
+            {"name": "DC_VOLTAGE", "value": -1.28},
+            {"name": "FAULT1", "value": 0.47000000000000003},
+            {"name": "FAULT2", "value": 0.92},
+            {"name": "FAULT3", "value": -0.76},
+            {"name": "FAULT4", "value": -0.72},
+            {"name": "FAULT5", "value": -0.68},
+            {"name": "FAULT6", "value": -0.21},
+            {"name": "FAULT7", "value": 1.2},
+            {"name": "FAULT8", "value": 2.14},
+            {"name": "FAULT9", "value": 0.12},
+            {"name": "IGBT_TEMP1", "value": -0.35000000000000003},
+            {"name": "IGBT_TEMP2", "value": -0.99},
+            {"name": "IGBT_TEMP3", "value": 0.31},
+            {"name": "WARN1", "value": 0.64},
+            {"name": "WARN2", "value": -0.15}
+          ]
+        },
+        {
+          "service_id": 3,
+          "service": [
+            {"name": "AC_ACTIVE", "value": -1.3900000000000001},
+            {"name": "AC_REACTIVE", "value": -0.87},
+            {"name": "AC_FREQ", "value": 1.72},
+            {"name": "AC_CNT1", "value": -1.23},
+            {"name": "AC_CNT2", "value": -1.8},
+            {"name": "AC_CNT3", "value": 3.0700000000000003},
+            {"name": "AC_VOLT1", "value": -0.37},
+            {"name": "AC_VOLT2", "value": -0.77},
+            {"name": "AC_VOLT3", "value": -3.0500000000000003},
+            {"name": "COMM_FAULT", "value": -2.06},
+            {"name": "COMM_WARN", "value": 1.47},
+            {"name": "DC_CURRENT", "value": -0.45},
+            {"name": "DC_POWER", "value": -0.76},
+            {"name": "DC_VOLTAGE", "value": -0.24},
+            {"name": "FAULT1", "value": 0.54},
+            {"name": "FAULT2", "value": -1.23},
+            {"name": "FAULT3", "value": 0.25},
+            {"name": "FAULT4", "value": 0.74},
+            {"name": "FAULT5", "value": 0.8200000000000001},
+            {"name": "FAULT6", "value": -0.15},
+            {"name": "FAULT7", "value": -0.9500000000000001},
+            {"name": "FAULT8", "value": 2.52},
+            {"name": "FAULT9", "value": 0.15},
+            {"name": "IGBT_TEMP1", "value": 0.37},
+            {"name": "IGBT_TEMP2", "value": -1.04},
+            {"name": "IGBT_TEMP3", "value": -0.2},
+            {"name": "WARN1", "value": -2.45},
+            {"name": "WARN2", "value": -0.85}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "field4",
+      "field": [
+        {
+          "service_id": 1,
+          "service": [
+            {"name": "ACTIVEPOWERCONSUMPTION", "value": 0.71},
+            {"name": "ACTIVEPOWERMAX", "value": 2.31},
+            {"name": "CTRATIO", "value": 0.22},
+            {"name": "FREQUENCY", "value": -0.36},
+            {"name": "IA", "value": -1.73},
+            {"name": "IB", "value": 1.41},
+            {"name": "IC", "value": 0.62},
+            {"name": "IINVERSE", "value": 0.9},
+            {"name": "INVERSEACTIVEPOWERMAX", "value": 1.33},
+            {"name": "INVERSEREACTIVEPOWERMAX", "value": 0.25},
+            {"name": "IZERO", "value": -0.03},
+            {"name": "IZEROMAX", "value": -1.21},
+            {"name": "LOADPERCENT", "value": -1.62},
+            {"name": "PF", "value": 0.35000000000000003},
+            {"name": "PRIMARYNCTRATIO", "value": 0.15},
+            {"name": "PTRATIO", "value": -0.02},
+            {"name": "REACTIVEPOWERCONSUMPSION", "value": -0.27},
+            {"name": "VA", "value": -1.07},
+            {"name": "VAB", "value": 1.67},
+            {"name": "VB", "value": 0.15},
+            {"name": "VBC", "value": 0.31},
+            {"name": "VC", "value": 0.78},
+            {"name": "VCA", "value": -0.27},
+            {"name": "VOB", "value": -0.41000000000000003},
+            {"name": "TOTALACTIVEPOWER", "value": -1.1500000000000001},
+            {"name": "TOTALACTIVEPOWERCONSUMPTION", "value": 1.37},
+            {"name": "TOTALAPPARENTPOWER", "value": 1.22},
+            {"name": "TOTALINVERSEACTIVEPOWER", "value": 0.09},
+            {"name": "TOTALINVERSEACTIVEPOWERCONSUMPTION", "value": -0.05},
+            {"name": "TOTALPOWERFACTOR", "value": -1.46},
+            {"name": "TOTALREACTIVEPOWER", "value": 1.28},
+            {"name": "TOTALREACTIVEPOWERCONSUMPTION", "value": 1.05}
+          ]
+        },
+        {
+          "service_id": 2,
+          "service": [
+            {"name": "ACTIVEPOWERCONSUMPTION", "value": -0.03},
+            {"name": "ACTIVEPOWERMAX", "value": -0.18},
+            {"name": "CTRATIO", "value": -1.46},
+            {"name": "FREQUENCY", "value": 1.61},
+            {"name": "IA", "value": -1.52},
+            {"name": "IB", "value": -1.74},
+            {"name": "IC", "value": 0.76},
+            {"name": "IINVERSE", "value": 0.75},
+            {"name": "INVERSEACTIVEPOWERMAX", "value": -0.44},
+            {"name": "INVERSEREACTIVEPOWERMAX", "value": 0.37},
+            {"name": "IZERO", "value": -0.5},
+            {"name": "IZEROMAX", "value": -0.63},
+            {"name": "LOADPERCENT", "value": 0.22},
+            {"name": "PF", "value": -0.32},
+            {"name": "PRIMARYNCTRATIO", "value": -0.8200000000000001},
+            {"name": "PTRATIO", "value": 1.36},
+            {"name": "REACTIVEPOWERCONSUMPSION", "value": 0.22},
+            {"name": "VA", "value": 0.29},
+            {"name": "VAB", "value": -0.73},
+            {"name": "VB", "value": 0.8},
+            {"name": "VBC", "value": 1.24},
+            {"name": "VC", "value": 0.32},
+            {"name": "VCA", "value": 0.1},
+            {"name": "VOB", "value": -0.7000000000000001},
+            {"name": "TOTALACTIVEPOWER", "value": 0.9},
+            {"name": "TOTALACTIVEPOWERCONSUMPTION", "value": 0.41000000000000003},
+            {"name": "TOTALAPPARENTPOWER", "value": -0.19},
+            {"name": "TOTALINVERSEACTIVEPOWER", "value": -0.27},
+            {"name": "TOTALINVERSEACTIVEPOWERCONSUMPTION", "value": -0.67},
+            {"name": "TOTALPOWERFACTOR", "value": 0.01},
+            {"name": "TOTALREACTIVEPOWER", "value": -1.12},
+            {"name": "TOTALREACTIVEPOWERCONSUMPTION", "value": -0.59}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "field5",
+      "field": [
+        {
+          "service_id": 1,
+          "service": [
+            {"name": "AC_Power", "value": -0.32},
+            {"name": "DC_Power", "value": -1.06},
+            {"name": "PowerGenerationEfficiency", "value": 0.8200000000000001}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "field6",
+      "field": [
+        {
+          "service_id": 1,
+          "service": [
+            {"name": "ActivePowerConsumption", "value": 0.49},
+            {"name": "ApparantPowerConsumption", "value": 0.38},
+            {"name": "CT_Ratio", "value": -1.74},
+            {"name": "DI1_Counter", "value": 1.07},
+            {"name": "DI2_Counter", "value": 1.04},
+            {"name": "DI_DebounceTime", "value": -0.14},
+            {"name": "DemandTime", "value": -0.28},
+            {"name": "Frequency", "value": -1.7},
+            {"name": "IA", "value": 1.1300000000000001},
+            {"name": "IAVG", "value": -1.04},
+            {"name": "IB", "value": -0.79},
+            {"name": "IC", "value": 1.19},
+            {"name": "Load_Factor_of_Phase_A", "value": 0.61},
+            {"name": "Load_Factor_of_Phase_B", "value": -0.32},
+            {"name": "Load_Factor_of_Phase_C", "value": -2.42},
+            {"name": "PT_Ratio", "value": -1.8800000000000001},
+            {"name": "Pf", "value": 0.55},
+            {"name": "ReactivePowerCounsumption", "value": 0.7000000000000001},
+            {"name": "VA", "value": -0.65},
+            {"name": "VAB", "value": -1.17},
+            {"name": "VAVG", "value": 1.93},
+            {"name": "VB", "value": 0.76},
+            {"name": "TotalApparentPower", "value": 0.35000000000000003},
+            {"name": "VC", "value": 0.43},
+            {"name": "VCA", "value": 0.62}
+          ]
+        },
+        {
+          "service_id": 2,
+          "service": [
+            {"name": "ActivePowerConsumption", "value": -0.65},
+            {"name": "ApparantPowerConsumption", "value": -0.6},
+            {"name": "CT_Ratio", "value": 2.2},
+            {"name": "DI1_Counter", "value": 0.43},
+            {"name": "DI2_Counter", "value": 0.21},
+            {"name": "DI_DebounceTime", "value": -1.11},
+            {"name": "DemandTime", "value": -0.68},
+            {"name": "Frequency", "value": -1.08},
+            {"name": "IA", "value": 2.49},
+            {"name": "IAVG", "value": 0.49},
+            {"name": "IB", "value": -0.27},
+            {"name": "IC", "value": -0.81},
+            {"name": "Load_Factor_of_Phase_A", "value": -1.26},
+            {"name": "Load_Factor_of_Phase_B", "value": -0.79},
+            {"name": "Load_Factor_of_Phase_C", "value": 1.23},
+            {"name": "PT_Ratio", "value": 1.46},
+            {"name": "Pf", "value": 0.36},
+            {"name": "ReactivePowerCounsumption", "value": 0.24},
+            {"name": "VA", "value": -1.02},
+            {"name": "VAB", "value": -1.51},
+            {"name": "VAVG", "value": 1.34},
+            {"name": "VB", "value": 0.43},
+            {"name": "TotalApparentPower", "value": 0.12},
+            {"name": "VC", "value": -0.75},
+            {"name": "VCA", "value": 2.21}
+          ]
+        },
+        {
+          "service_id": 3,
+          "service": [
+            {"name": "ActivePowerConsumption", "value": 1.24},
+            {"name": "ApparantPowerConsumption", "value": 0.32},
+            {"name": "CT_Ratio", "value": -0.5700000000000001},
+            {"name": "DI1_Counter", "value": -1.18},
+            {"name": "DI2_Counter", "value": 0.26},
+            {"name": "DI_DebounceTime", "value": -0.8300000000000001},
+            {"name": "DemandTime", "value": -1.1500000000000001},
+            {"name": "Frequency", "value": 1.3900000000000001},
+            {"name": "IA", "value": 0.88},
+            {"name": "IAVG", "value": 0.04},
+            {"name": "IB", "value": -1.04},
+            {"name": "IC", "value": 1.33},
+            {"name": "Load_Factor_of_Phase_A", "value": 0.67},
+            {"name": "Load_Factor_of_Phase_B", "value": 0.59},
+            {"name": "Load_Factor_of_Phase_C", "value": -0.4},
+            {"name": "PT_Ratio", "value": -1.44},
+            {"name": "Pf", "value": -1.7},
+            {"name": "ReactivePowerCounsumption", "value": 0.86},
+            {"name": "VA", "value": 0.46},
+            {"name": "VAB", "value": -0.07},
+            {"name": "VAVG", "value": -1.34},
+            {"name": "VB", "value": -0.56},
+            {"name": "TotalApparentPower", "value": -0.51},
+            {"name": "VC", "value": 0.92},
+            {"name": "VCA", "value": 0.97}
+          ]
+        }
+      ]
+    }
+  ]
+}

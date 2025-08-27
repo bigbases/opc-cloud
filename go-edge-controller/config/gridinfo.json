@@ -1,0 +1,100 @@
+{
+  "header": {
+    "site_id": 1,
+    "PlatformLayerNum": 1,
+    "FieldLayerNum": 6
+  },
+  "PlatformLayer": {
+    "Name": "Mirae building Microgrid",
+    "Broker_IP": "117.17.198.17",
+    "Protocol": "AMQP-0-9-1",
+    "Security": "SSL/TLS1.3",
+    "Cipher Algorithm": "AES256_GCM",
+    "Routing key": "abcd"
+  },
+  "FieldDeviceLayer": [
+    {
+      "fieldId":"field1",
+      "Name": "Battery",
+      "components": [
+        {"Device": "Rack"},
+        {"Device": "Switch"},
+        {"Device": "Measure_Sensor1"}
+      ],
+      "roles": [
+        {"role": "StorageDevice"},
+        {"role": "ControlDevice"}
+      ]
+    },
+    {
+      "fieldId": "field2",
+      "Name": "DC/DC_Convertor",
+      "components": [
+        {"Device": "Controller"},
+        {"Device": "Switch"},
+        {"Device": "Measure_Sensor1"}
+      ],
+      "roles": [
+        {"role": "LoadDevice"},
+        {"role": "ControlDevice"},
+        {"role": "GensetDevice"}
+      ]
+    },
+    {
+      "fieldId":"field3",
+      "Name": "AC/DC_Invertor",
+      "components": [
+        {"Device": "Controller"},
+        {"Device": "Switch"},
+        {"Device": "Measure_Sensor1"}
+      ],
+      "roles": [
+        {"role": "LoadDevice"},
+        {"role": "ControlDevice"},
+        {"role": "GensetDevice"}
+      ]
+    },
+    {
+      "fieldID":"field4",
+      "Name": "TR",
+      "components": [
+        {"Device": "Controller"},
+        {"Device": "Switch"},
+        {"Device": "Measure_Sensor1"}
+      ],
+      "roles": [
+        {"role": "LoadDevice"},
+        {"role": "ControlDevice"},
+        {"role": "GensetDevice"}
+      ]
+    },
+    {
+      "fieldId":"field5",
+      "Name": "PhotoVolatic Equipment",
+      "components": [
+        {"Device": "Controller"},
+        {"Device": "Switch"},
+        {"Device": "Measure_Sensor1"}
+      ],
+      "roles": [
+        {"role": "LoadDevice"},
+        {"role": "ControlDevice"},
+        {"role": "GensetDevice"}
+      ]
+    },
+    {
+      "fieldId":"field6",
+      "Name": "EVCharger Equipment",
+      "components": [
+        {"Device": "Controller"},
+        {"Device": "Switch"},
+        {"Device": "Measure_Sensor1"}
+      ],
+      "roles": [
+        {"role": "LoadDevice"},
+        {"role": "ControlDevice"},
+        {"role": "GensetDevice"}
+      ]
+    }
+  ]
+}
